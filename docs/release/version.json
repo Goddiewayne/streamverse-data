@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "versionName": "1.9.77",
-  "versionCode": 124,
-  "releaseNotes": "Restore StreamVerse playback and refresh moved source addresses.",
+  "versionName": "1.9.78",
+  "versionCode": 125,
+  "releaseNotes": "Improve browser playback startup and refresh provider routing.",
   "apks": {
     "phone": {
-      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.77-release.apk",
+      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.78-release.apk",
       "packageName": "com.streamverse.app",
-      "versionCode": 124,
-      "versionName": "1.9.77",
+      "versionCode": 125,
+      "versionName": "1.9.78",
       "sizeBytes": 19113152,
-      "sha256": "8de52b447b7cf6a2f805b08a99838d7141aaa21c3d7bc0855257292ccff6900e",
+      "sha256": "c0af693d844f9b6f11363358ce5590bfaade40888a578fd5fa756fbfd0e4b602",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     },
     "tv": {
-      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.77-release.apk",
+      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.78-release.apk",
       "packageName": "com.streamverse.tv",
-      "versionCode": 122,
-      "versionName": "1.9.77",
-      "sizeBytes": 18519398,
-      "sha256": "6e87c688dae555b082493d362cff526bab832270c6bf0ebe2ba4d40516c55b8b",
+      "versionCode": 123,
+      "versionName": "1.9.78",
+      "sizeBytes": 18519399,
+      "sha256": "1779345bf1c5558ce5e7397a4cbc15c7edb91c40d21335f41c24babf7ffbfaa1",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     }
   }
