@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "versionName": "1.9.78",
-  "versionCode": 125,
-  "releaseNotes": "Improve browser playback startup and refresh provider routing.",
+  "versionName": "1.9.79",
+  "versionCode": 126,
+  "releaseNotes": "VueFlux branding, account sign-in, background audio and playback controls, Data Saver, and TV sleep timer updates.",
   "apks": {
     "phone": {
-      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.78-release.apk",
+      "url": "https://goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.79-release.apk",
       "packageName": "com.streamverse.app",
-      "versionCode": 125,
-      "versionName": "1.9.78",
-      "sizeBytes": 19113152,
-      "sha256": "c0af693d844f9b6f11363358ce5590bfaade40888a578fd5fa756fbfd0e4b602",
+      "versionCode": 126,
+      "versionName": "1.9.79",
+      "sizeBytes": 20705254,
+      "sha256": "fb8efbfdae62bb64366bf7d5bd30815366c946c609402a5b2740cbd9e499b561",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     },
     "tv": {
-      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.78-release.apk",
+      "url": "https://goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.79-release.apk",
       "packageName": "com.streamverse.tv",
-      "versionCode": 123,
-      "versionName": "1.9.78",
-      "sizeBytes": 18519399,
-      "sha256": "1779345bf1c5558ce5e7397a4cbc15c7edb91c40d21335f41c24babf7ffbfaa1",
+      "versionCode": 124,
+      "versionName": "1.9.79",
+      "sizeBytes": 18936145,
+      "sha256": "ed22beab42ea4efad2c8040347a8d46f6797a3a920001b60a86302fcd957b085",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     }
   }
