@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "versionName": "1.9.80",
-  "versionCode": 127,
-  "releaseNotes": "Quieter auto-hiding player options, clearer scrollable options, and faster channel startup through guarded warm-resolution reuse and direct-media preparation. Preserves provider and Firebase configuration, feed authorization, URL expiry, settings invalidation and exclusive audio ownership. Live-provider instant startup and physical-device endurance remain unverified.",
+  "versionName": "1.9.81",
+  "versionCode": 128,
+  "releaseNotes": "Phone player redesign, playback status and recovery actions, and consistent channel-logo legibility across Android, iOS and the hosted phone player. Package IDs and saved-data compatibility are preserved. Physical-device, Fire TV, iOS runtime and extended endurance validation remain limited.",
   "apks": {
     "phone": {
-      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.80-release.apk",
+      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.81-release.apk",
       "packageName": "com.streamverse.app",
-      "versionCode": 127,
-      "versionName": "1.9.80",
-      "sizeBytes": 20705230,
-      "sha256": "bd5851249d331fc35acc3e6d042cdddadf35eef15e6913cb52a9c862de9d9eb4",
+      "versionCode": 128,
+      "versionName": "1.9.81",
+      "sizeBytes": 20737998,
+      "sha256": "67ecfdf4a6f03ff3a5568ab7fd2d962c82ce970db45a3734be6c602b9cc6f78a",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     },
     "tv": {
-      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.80-release.apk",
+      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.81-release.apk",
       "packageName": "com.streamverse.tv",
-      "versionCode": 125,
-      "versionName": "1.9.80",
-      "sizeBytes": 18936130,
-      "sha256": "2bdce441e49e345ee590154e7ca963516f55de811586ecf34ed9ca2b08dce60e",
+      "versionCode": 126,
+      "versionName": "1.9.81",
+      "sizeBytes": 18936107,
+      "sha256": "6595126d940964611dfbc02f5cc9a7fce3985844011d68a2710d606ac59e1724",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     }
   }
