@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "versionName": "1.9.79",
-  "versionCode": 126,
-  "releaseNotes": "VueFlux branding, account sign-in, background audio and playback controls, Data Saver, and TV sleep timer updates.",
+  "versionName": "1.9.80",
+  "versionCode": 127,
+  "releaseNotes": "Quieter auto-hiding player options, clearer scrollable options, and faster channel startup through guarded warm-resolution reuse and direct-media preparation. Preserves provider and Firebase configuration, feed authorization, URL expiry, settings invalidation and exclusive audio ownership. Live-provider instant startup and physical-device endurance remain unverified.",
   "apks": {
     "phone": {
-      "url": "https://goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.79-release.apk",
+      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.80-release.apk",
       "packageName": "com.streamverse.app",
-      "versionCode": 126,
-      "versionName": "1.9.79",
-      "sizeBytes": 20705254,
-      "sha256": "fb8efbfdae62bb64366bf7d5bd30815366c946c609402a5b2740cbd9e499b561",
+      "versionCode": 127,
+      "versionName": "1.9.80",
+      "sizeBytes": 20705230,
+      "sha256": "bd5851249d331fc35acc3e6d042cdddadf35eef15e6913cb52a9c862de9d9eb4",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     },
     "tv": {
-      "url": "https://goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.79-release.apk",
+      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.80-release.apk",
       "packageName": "com.streamverse.tv",
-      "versionCode": 124,
-      "versionName": "1.9.79",
-      "sizeBytes": 18936145,
-      "sha256": "ed22beab42ea4efad2c8040347a8d46f6797a3a920001b60a86302fcd957b085",
+      "versionCode": 125,
+      "versionName": "1.9.80",
+      "sizeBytes": 18936130,
+      "sha256": "2bdce441e49e345ee590154e7ca963516f55de811586ecf34ed9ca2b08dce60e",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     }
   }
