@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "versionName": "1.9.84",
-  "versionCode": 131,
-  "releaseNotes": "Clearer saved-channel states and recovery, a faster route from an empty library to Search, and more translucent playback controls and panels.",
+  "versionName": "1.9.85",
+  "versionCode": 132,
+  "releaseNotes": "Reduced availability polling, a clearer Home-to-watch path and less text behind playback sheets.",
   "apks": {
     "phone": {
-      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.84-release.apk",
+      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.85-release.apk",
       "packageName": "com.streamverse.app",
-      "versionCode": 131,
-      "versionName": "1.9.84",
+      "versionCode": 132,
+      "versionName": "1.9.85",
       "sizeBytes": 20738022,
-      "sha256": "a25457a58fcd51d2f7e52b2668979014d06548bae2658bbc13d7b0c7c1643f58",
+      "sha256": "c428d08882ce2e867ad23d08377215de87192cb7dfccc2c67de7f74c64e4b09a",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     },
     "tv": {
-      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.84-release.apk",
+      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.85-release.apk",
       "packageName": "com.streamverse.tv",
-      "versionCode": 129,
-      "versionName": "1.9.84",
-      "sizeBytes": 18936113,
-      "sha256": "dce89d46cfaaa1682ce1fc9ab8341579b1bef927fafa7f1a1e1d4b34a0af6041",
+      "versionCode": 130,
+      "versionName": "1.9.85",
+      "sizeBytes": 18936124,
+      "sha256": "0e11b1aa89e1c401d40d5d22c7ba7888cd878ce95db4e51703c8149c06eb55b9",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     }
   }
