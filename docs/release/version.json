@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "versionName": "1.9.82",
-  "versionCode": 129,
-  "releaseNotes": "Continue Watching, clearer programme guidance, safer channel switching, and Schedule navigation with explicit playback choices and accurate filters. Physical-device and source coverage remain limited.",
+  "versionName": "1.9.83",
+  "versionCode": 130,
+  "releaseNotes": "Gives Android TV and Fire TV more time to fetch update metadata on slow connections while preserving signed APK verification.",
   "apks": {
     "phone": {
-      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.82-release.apk",
+      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.83-release.apk",
       "packageName": "com.streamverse.app",
-      "versionCode": 129,
-      "versionName": "1.9.82",
+      "versionCode": 130,
+      "versionName": "1.9.83",
       "sizeBytes": 20738022,
-      "sha256": "4625a7711b0bc697d6eed86635de026b978d371ccb344abebbb3d8f8dc7bb138",
+      "sha256": "06aea7851f4ba6b3c1942adcb32d2b94fdd86ea2c038c40ee6d80bcefb836233",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     },
     "tv": {
-      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.82-release.apk",
+      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.83-release.apk",
       "packageName": "com.streamverse.tv",
-      "versionCode": 127,
-      "versionName": "1.9.82",
-      "sizeBytes": 18936147,
-      "sha256": "389e7cc7d07927da13d702d780562c09d6a7618baba0cc6ff9cc45a265ec35f8",
+      "versionCode": 128,
+      "versionName": "1.9.83",
+      "sizeBytes": 18936161,
+      "sha256": "28b4ab01cdaa17858ffb361d00ee0947269cb916b9cc02b98fc37d28048b9c3a",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     }
   }
