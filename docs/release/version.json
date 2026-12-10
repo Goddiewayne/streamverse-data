@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "versionName": "1.9.85",
-  "versionCode": 132,
-  "releaseNotes": "Reduced availability polling, a clearer Home-to-watch path and less text behind playback sheets.",
+  "versionName": "1.9.86",
+  "versionCode": 133,
+  "releaseNotes": "Return to Last channel on Mobile and Android TV, search TV listings by programme/team within the selected time window, and export confirmed future programmes to a calendar. No playback engine, feed verification rule, logo treatment or release identity was changed. Hosted HBO video playback from this environment remains blocked by the gateway (HTTP 409); that validation limitation is recorded.",
   "apks": {
     "phone": {
-      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.85-release.apk",
+      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.86-release.apk",
       "packageName": "com.streamverse.app",
-      "versionCode": 132,
-      "versionName": "1.9.85",
-      "sizeBytes": 20738022,
-      "sha256": "c428d08882ce2e867ad23d08377215de87192cb7dfccc2c67de7f74c64e4b09a",
+      "versionCode": 133,
+      "versionName": "1.9.86",
+      "sizeBytes": 20737998,
+      "sha256": "b602eb1c043b260c8fe0650e980d6cf7fbfec596c5b45eb6fd17baed956d4299",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     },
     "tv": {
-      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.85-release.apk",
+      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.86-release.apk",
       "packageName": "com.streamverse.tv",
-      "versionCode": 130,
-      "versionName": "1.9.85",
-      "sizeBytes": 18936124,
-      "sha256": "0e11b1aa89e1c401d40d5d22c7ba7888cd878ce95db4e51703c8149c06eb55b9",
+      "versionCode": 131,
+      "versionName": "1.9.86",
+      "sizeBytes": 18936079,
+      "sha256": "8b8bb79c43092d3ec1d8dfb65196d5181307434283790f0838a7685e6ac3bc7e",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     }
   }
