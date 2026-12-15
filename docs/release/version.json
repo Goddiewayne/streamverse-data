@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "versionName": "1.9.92",
-  "versionCode": 139,
-  "releaseNotes": "The loading ring now glows in the channel's own colour, shows each connection stage, and lands with a flash when the picture appears.",
+  "versionName": "1.9.93",
+  "versionCode": 140,
+  "releaseNotes": "Every channel now appears once in channel lists: other country editions and repeat listings show up as extra feeds under it. The player's menus take on the refreshed glass look, and the TV app no longer runs out of memory or freezes when the full catalogue loads.",
   "apks": {
     "phone": {
-      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.92-release.apk",
+      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.93-release.apk",
       "packageName": "com.streamverse.app",
-      "versionCode": 139,
-      "versionName": "1.9.92",
-      "sizeBytes": 21566434,
-      "sha256": "d8fa0450360e4fe7b1ea28d5d76b5e2eef54cd094f504faffc52c3ac400e0ab5",
+      "versionCode": 140,
+      "versionName": "1.9.93",
+      "sizeBytes": 21582790,
+      "sha256": "704af91e7157f2fa2b8a27ccc0853bc73744c5c6ca1a717a1510f0e17fd69889",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     },
     "tv": {
-      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.92-release.apk",
+      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.93-release.apk",
       "packageName": "com.streamverse.tv",
-      "versionCode": 137,
-      "versionName": "1.9.92",
-      "sizeBytes": 19774835,
-      "sha256": "608cc4508a876ddf2a9389c59868e63f970fbdfa70060e968f9de5df82d74d73",
+      "versionCode": 138,
+      "versionName": "1.9.93",
+      "sizeBytes": 19775346,
+      "sha256": "3cbf512da6a42f6fb4ead269cf67a3306e6d29c01f680de8b841bc4640d4e9d5",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     }
   }
