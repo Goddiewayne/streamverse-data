@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "versionName": "1.9.94",
-  "versionCode": 141,
-  "releaseNotes": "Switch feed and Retry now appear only after a channel has actually failed to play, not while it is still loading or recovering.",
+  "versionName": "1.9.95",
+  "versionCode": 142,
+  "releaseNotes": "The app now checks for updates every time you open it and asks whether to update straight away.",
   "apks": {
     "phone": {
-      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.94-release.apk",
+      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.95-release.apk",
       "packageName": "com.streamverse.app",
-      "versionCode": 141,
-      "versionName": "1.9.94",
-      "sizeBytes": 21582794,
-      "sha256": "bbee2cbd45e4589c30c504cf52c5aef79d15d832d0b0a035e9efc571d72ce60b",
+      "versionCode": 142,
+      "versionName": "1.9.95",
+      "sizeBytes": 21582790,
+      "sha256": "bb583273a355bdecdb9e01c708665fd8b47cb2ff5e32d429889bb2e2e47eb42d",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     },
     "tv": {
-      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.94-release.apk",
+      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.95-release.apk",
       "packageName": "com.streamverse.tv",
-      "versionCode": 139,
-      "versionName": "1.9.94",
-      "sizeBytes": 19775341,
-      "sha256": "9cf61767c1d5038abe6cb7bf5d7462d41edea32b66bffd628b6c7b6ff10ac1a1",
+      "versionCode": 140,
+      "versionName": "1.9.95",
+      "sizeBytes": 19775350,
+      "sha256": "54cdf3ee44122a9bef70e82d08fef0c4abaa4c58b88b17ed722b9edd7f983e24",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     }
   }
