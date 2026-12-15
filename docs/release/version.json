@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "versionName": "1.9.87",
-  "versionCode": 134,
-  "releaseNotes": "Provider player branding, pop-up and redirect protection, and the VueFlux launch reveal with TV navigation sounds.",
+  "versionName": "1.9.92",
+  "versionCode": 139,
+  "releaseNotes": "The loading ring now glows in the channel's own colour, shows each connection stage, and lands with a flash when the picture appears.",
   "apks": {
     "phone": {
-      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.87-release.apk",
+      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.92-release.apk",
       "packageName": "com.streamverse.app",
-      "versionCode": 134,
-      "versionName": "1.9.87",
-      "sizeBytes": 20801654,
-      "sha256": "b1f18829fcd7994da8162097bc04f62bb433f4a32900f0c5bb0d8329a647216d",
+      "versionCode": 139,
+      "versionName": "1.9.92",
+      "sizeBytes": 21566434,
+      "sha256": "d8fa0450360e4fe7b1ea28d5d76b5e2eef54cd094f504faffc52c3ac400e0ab5",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     },
     "tv": {
-      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.87-release.apk",
+      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.92-release.apk",
       "packageName": "com.streamverse.tv",
-      "versionCode": 132,
-      "versionName": "1.9.87",
-      "sizeBytes": 18993658,
-      "sha256": "943b356dc234175a939dbc8ac33d34a93f39e0834581d3317ef09bdbf31cac2f",
+      "versionCode": 137,
+      "versionName": "1.9.92",
+      "sizeBytes": 19774835,
+      "sha256": "608cc4508a876ddf2a9389c59868e63f970fbdfa70060e968f9de5df82d74d73",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     }
   }
