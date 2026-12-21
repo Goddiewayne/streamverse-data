@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "versionName": "1.9.96",
-  "versionCode": 143,
-  "releaseNotes": "Save a channel to My Channels with the heart beside its name while watching. Under the picture you now get one-tap Feed, Quality, Fit, Audio only and Schedule buttons, plus an Up next list. Home rows show more channels at a glance, programme details are easier to read over the picture, countries are shown by name, and updates and playback now work on more kinds of networks, including ones where IPv6 is broken or Android's own connection check is blocked.",
+  "versionName": "1.9.97",
+  "versionCode": 144,
+  "releaseNotes": "Live TV and radio recover more reliably after interruptions. Play now restarts a stopped channel from the TV remote, phone and Android media controls. The TV guide and programme panels are easier to read.",
   "apks": {
     "phone": {
-      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.96-release.apk",
+      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.97-release.apk",
       "packageName": "com.streamverse.app",
-      "versionCode": 143,
-      "versionName": "1.9.96",
-      "sizeBytes": 21600890,
-      "sha256": "558d963bab3cde0c9f39850ca269dea8207adb6aa30c3ca6cd8f20f3c5fe5b65",
+      "versionCode": 144,
+      "versionName": "1.9.97",
+      "sizeBytes": 21600914,
+      "sha256": "1d8a857ee30a05002a80434ac4fe428a8626bcdd6e922abdc9f791d779b2f012",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     },
     "tv": {
-      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.96-release.apk",
+      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.97-release.apk",
       "packageName": "com.streamverse.tv",
-      "versionCode": 141,
-      "versionName": "1.9.96",
-      "sizeBytes": 19793530,
-      "sha256": "d60b2675401445b417854cdf822f43eabd948030b52c3f87f518afdba2af44e3",
+      "versionCode": 142,
+      "versionName": "1.9.97",
+      "sizeBytes": 19793552,
+      "sha256": "2da640147fece48f6f9c2914cf3ef1798aa6c96aa0ee06916f3bf25151c95c93",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     }
   }
