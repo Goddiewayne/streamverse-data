@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "versionName": "1.9.98",
-  "versionCode": 145,
-  "releaseNotes": "Link your TV from Home, send a channel or open the remote directly from the player, and pair a phone from the TV sidebar. Browse clearer channel names and regional editions with improved guide and favourites handling.",
+  "versionName": "1.9.99",
+  "versionCode": 146,
+  "releaseNotes": "Home and Up next now show only recently checked TV feeds with moving video and non-silent audio. Find other channels in Search. Improved channel editions and programme listings.",
   "apks": {
     "phone": {
-      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.98-release.apk",
+      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-Phone-v1.9.99-release.apk",
       "packageName": "com.streamverse.app",
-      "versionCode": 145,
-      "versionName": "1.9.98",
+      "versionCode": 146,
+      "versionName": "1.9.99",
       "sizeBytes": 21617298,
-      "sha256": "d49f2e727f4a6441b3da482412218bf46782102fc7b2e76231aa161ea27b6e25",
+      "sha256": "6738e67f0936a31647646f4fd5df0dded5b4ade403a55f0ebb578ee5d2c15af2",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     },
     "tv": {
-      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.98-release.apk",
+      "url": "https://Goddiewayne.github.io/streamverse-data/release/StreamVerse-TV-v1.9.99-release.apk",
       "packageName": "com.streamverse.tv",
-      "versionCode": 143,
-      "versionName": "1.9.98",
-      "sizeBytes": 19809949,
-      "sha256": "f3dea4923e57eb0fd4f9fa6e3fde63a2926d1c90a56f9690c212b873c9541971",
+      "versionCode": 144,
+      "versionName": "1.9.99",
+      "sizeBytes": 19809955,
+      "sha256": "c5f09e1ebef7dc529f7ff11643a1543a2622fdd481d1852a5fab8d98c1463371",
       "certificateSha256": "f7e4f25a3721950238f8bdbb7f508275f02fd9de8781fa1d97e8032351adc647"
     }
   }
